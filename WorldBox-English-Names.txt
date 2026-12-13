@@ -1,0 +1,29 @@
+WorldBox — English Names (Onomastics)
+Copy ONE code at a time, only the code, nothing else.
+In WorldBox: Culture > Onomastics Glyphs > pick the tab >
+'Load template from clipboard' at the bottom. Repeat for all 5.
+
+Unit Names
+```
+0/1|0:james john robert michael william david richard charles joseph thomas donald daniel paul mark george kenneth steven edward brian ronald anthony kevin jason matthew gary timothy larry jeffrey frank scott eric stephen andrew raymond gregory joshua jerry dennis walter patrick peter harold douglas henry carl arthur ryan roger ethan jacob luke owen liam noah oliver harry jack alfie charlie freddie archie leo alexander benjamin samuel isaac elijah adam aaron nathan jonathan zachary caleb christian tyler austin dylan evan jordan brandon justin fred frederick hugh hugo toby oscar felix max miles edwin albert victor stanley reginald;1:mary patricia linda barbara elizabeth jennifer maria susan margaret dorothy lisa nancy karen betty helen sandra donna carol ruth sharon michelle laura sarah kimberly deborah jessica shirley cynthia angela melissa brenda amy anna rebecca virginia kathleen pamela martha debra amanda stephanie carolyn christine marie janet catherine frances ann joyce diane alice julie heather teresa doris gloria evelyn jean cheryl katherine judith rose janice kelly nicole judy christina kathy theresa beverly denise tammy irene jane lori rachel marilyn andrea kathryn louise sara anne jacqueline emily emma olivia ava sophia isabella mia charlotte amelia harper abigail ella scarlett grace chloe victoria riley aria lily aubrey zoey penelope hannah layla nora camila leah lucy sophie maisie ruby ivy freya florence edith ada clara
+```
+
+Family Names
+```
+0|0:smith jones taylor brown wilson davies evans thomas roberts walker wright thompson white harris martin turner cooper ward baker hill moore clark king young scott green adams carter hall allen wood morgan bailey phillips parker lee kelly hughes bennett cook barnes ross cox richardson watson brooks gray price davis miller anderson jackson lewis robinson nelson rivera campbell mitchell edwards collins stewart morris murphy rogers peterson reed howard james russell griffin hayes myers ford hamilton graham sullivan wallace woods cole west jordan owens reynolds fisher ellis harrison gibson macdonald marshall murray freeman wells webb simpson stevens tucker porter hunter hicks crawford henry boyd mason kennedy warren dixon burns gordon shaw holmes rice robertson hunt black daniels palmer mills nichols grant knight ferguson rose stone hawkins dunn perkins hudson spencer gardner stephens payne pierce berry matthews arnold wagner willis watkins olson carroll duncan snyder hart cunningham bradley lane andrews harper fox riley armstrong carpenter weaver greene blackburn bryant morrow garrett hanson
+```
+
+Clan Names
+```
+0_1/1_0|0:smith jones taylor brown wilson davies evans thomas roberts walker wright thompson white harris martin turner cooper ward baker hill moore clark king young scott green adams carter hall allen wood morgan bailey phillips parker lee kelly hughes bennett cook;1:clan house family order guild
+```
+
+Village Names
+```
+01/2|0:ash birch brook clay dun elm fern glen hart kirk long maple marsh beck oak pine rye rock rose sea stone thorn west willow win;1:ford ham ton bury ley wick field don stead well thorpe bridge shire bourne;2:oxford york bath durham chester lancaster canterbury exeter lincoln norwich salisbury winchester cambridge gloucester worcester hereford shrewsbury carlisle kendal truro plymouth bristol leeds sheffield coventry derby leicester nottingham portsmouth southampton
+```
+
+Kingdom Names
+```
+0_1/1_3_2|0:great holy united northern southern eastern western royal grand ancient eternal golden iron sacred free high;1:kingdom empire realm dominion commonwealth lands;2:york wessex mercia northumbria kent sussex essex norfolk suffolk cornwall devon somerset durham chester lancaster albion britannia anglia london oxford bath canterbury;3:of
+```
